@@ -1,0 +1,9 @@
+{
+ "name": "On Track", "short_name": "On Track", "description": "Bleib auf deinem Weg.", "lang": "de",
+ "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait",
+ "background_color": "#242527", "theme_color": "#242527",
+ "icons": [
+  {"src": "icon-180.png", "sizes": "180x180", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+ ]
+}
