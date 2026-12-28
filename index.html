@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; media-src 'self' blob:; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <title>On Track</title>
@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<!-- © 2026 On Track. Alle Rechte vorbehalten. -->
+<!-- © 2026 CachoApp. Alle Rechte vorbehalten. -->
 <div id="app"></div>
 <div id="hinweis" role="status"></div>
 <script src="daten.js"></script>

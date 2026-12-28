@@ -1,3 +1,7 @@
+Bilder im Demo-Modus: demo-mann.jpg, Foto von William Choquette (https://www.pexels.com/photo/an-on-treadmill-1954524/), demo-frau.jpg, Foto von Tim Savage (https://www.pexels.com/photo/photo-of-woman-jumping-1921761/), beide unter der Pexels-Lizenz (https://www.pexels.com/license/). Farben und Hintergrund wurden angepasst.
+
+Texterkennung: ocr.js, ocr-worker.js und ocr-kern.wasm.js sind Tesseract.js und tesseract.js-core, deu.traineddata.gz stammt aus dem Tesseract-Projekt. Alle stehen unter der Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
 Die Dateien titel.woff2 (Bricolage Grotesque) und text.woff2 (Hanken Grotesk) stehen unter der SIL Open Font License. Sie gehören nicht zu den Rechten an On Track.
 
 Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
