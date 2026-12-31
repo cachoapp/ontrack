@@ -1,5 +1,5 @@
 // On Track. Sorgt dafür, dass die App ohne Internet läuft. © 2026 CachoApp.
-const V='ontrack-1.4';
+const V='ontrack-1.5';
 // Die Texterkennung wird erst beim ersten Gebrauch geladen und dann behalten
 const O=/\/(ocr[\w.-]*\.js|deu\.traineddata\.gz)$/;
 const D=['./','index.html','app.css','app.js','daten.js','titel.woff2','text.woff2','logo-180.png','logo-512.png','manifest.webmanifest','demo-mann.jpg','demo-frau.jpg'];
